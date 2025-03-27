@@ -13,7 +13,8 @@
 | [market-observer](https://github.com/TakiMoysha/market-observer) | proxy-market,  | `ts, elysia` |
 | [devlab.rs]() | inspired "Windows Dev Home" project, management through the terminal | `rust` |
 | [backend-benchmarks](https://github.com/TakiMoysha/backend-benchmarks) | loading testing of backend, mostly python software | `python, rust, c` |
-| [vauth.rs]() | WebAuth - Authenticator emulator for linux (wayland) | ... |
+| [vauthn.rs]() | WebAuthn - Authenticator emulator for linux (wayland) | ... |
+| [webpydemo](https://github.com/TakiMoysha/taki-webpydemo) | server and tuling for microservices, wsdk; </br>  stage server for my devlab | `python, ...` |
 
 <div align="center">
   <h2 align>
